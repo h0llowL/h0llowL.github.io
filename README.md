@@ -1,2 +1,2 @@
 # h0llowL.github.io
-h0llowls site / coded by Jack105WA
+h0llowLs site / coded by Jack105WA
