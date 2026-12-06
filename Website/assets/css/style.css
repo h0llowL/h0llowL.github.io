@@ -82,3 +82,11 @@ body {
     height: auto;
     border: 0px
     }
+    .cat {
+    position: absolute;
+    bottom: 20px;
+    left: 10px;
+    max-width: 12%;
+    height: auto;
+    border: 0px
+    }
