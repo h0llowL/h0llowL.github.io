@@ -29,6 +29,9 @@ body {
     background-color: #1d1d1d;
     }
     footer {
+      position: relative;
+      bottom: -20px;
+      font-weight: bold;
         color: white
     }
     a {
