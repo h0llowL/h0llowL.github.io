@@ -1,0 +1,77 @@
+body {
+      background-color: rgb(0, 0, 0);
+      font-family: 'Fredoka', sans-serif;
+    }
+    h1 {
+      color: rgb(255, 255, 255);
+      font-style: italic;
+    }
+    .aboutcard {
+      color: rgb(255, 255, 255);
+    }
+    .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: rgb(0, 0, 0);
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    border: 2px solid #ffffff;
+    font-style: italic;
+    }
+  .btn:hover {
+    background-color: #1d1d1d;
+    }
+    footer {
+        color: white
+    }
+    a {
+        color: white
+    }
+    .container {
+      max-width: 1000px; /* Limits how wide the page gets */
+      margin: 0 auto;    /* Centers the container horizontally */
+      padding: 20px;     /* Adds breathing room on smaller screens */
+      text-align: center;
+    }
+        h1 {
+      font-size: 5rem;
+    }
+    .box {
+    width: 800px;
+    height: 350px;
+    background-color: #000000;
+    border: 2px solid #ffffff;
+    padding: 20px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    color: white
+  }
+
+    .Icon {
+    max-width: 10%;
+    height: auto;
+    border: 0px
+    }
+
+      .boxtitle {
+      font-size: 3rem;
+    }
+    .logos {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    max-width: 10%;
+    height: auto;
+    border: 0px
+    }
+    .logos2 {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    max-width: 10%;
+    height: auto;
+    border: 0px
+    }
